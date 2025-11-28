@@ -1,0 +1,84 @@
+
+h1{
+    text-align: center;
+    background: #444;
+    color: #fff;
+    width: 80%;
+    margin-left: 35px;
+    background: linear-gradient(to left, blue, orange,navy, green);
+}
+
+.sendBtn{
+    border-radius: 50px;
+    background: #555;
+    font-size: 20px;
+    color: #ff0000;
+    margin:5px 35px;
+}
+
+input{
+    border-radius: 50px;
+    background: #d3d3d3;
+    font-size: 20px;
+    margin:5px 35px;
+    width: 60%;
+    height: 45px;
+    transition: width 0.3s ease-in-out;
+}
+
+input:focus{
+    width: 80%;
+    border-color: aqua;
+    outline: none;
+}
+
+input:hover{
+    width: 80%;
+}
+.todo{
+    list-style: none;
+}
+
+.errMessage{
+    color: #ff0000;
+    text-align: center;
+    font-size: 24px;
+}
+.successful{
+    color: green;
+    text-align: center;
+}
+
+
+.remove{
+    font-size: 28px;
+    text-align: center;
+    border-radius: 50%;
+    height: 70%;
+    background: #ff0000;
+    color: #fff;
+    
+
+}
+
+.added-list h3{
+    text-align: center;
+    margin-top: 80px;
+    border-bottom-style:dotted;
+}
+
+.list-items{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: start;
+    border: 1px solid grey;
+    border-radius: 50px;
+    width: 90%;
+    list-style: none;
+    font-size: 20px;
+    margin: 20px;
+    background: #555;
+    color: #fff;
+    padding: 15px;
+}
